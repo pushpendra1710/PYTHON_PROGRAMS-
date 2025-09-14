@@ -1,3 +1,4 @@
+# Write a Python Program to Find LCM.
 num1 = int(input("Enter the number: " ))
 num2 = int(input("Enter the number: " ))
 
